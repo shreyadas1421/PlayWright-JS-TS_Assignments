@@ -1,6 +1,6 @@
 import{test,expect} from '@playwright/test';
-import { loginpage } from '../pagesObjects/loginPage';
-import data  from '../logindata.json'
+import { loginpage } from '../../pagesObjects/loginPage';
+import data  from '../../logindata.json'
 
 test('Valid Login Test', async ({page}) => 
     {
