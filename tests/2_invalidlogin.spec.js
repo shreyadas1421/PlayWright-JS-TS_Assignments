@@ -19,3 +19,10 @@ test('inValid Login Test', async ({page}) =>
         await expect(page).toHaveURL(/login/);
         
     });
+
+test('dirrefent url Test', async ({page}) => 
+{
+        const LoginPage = new loginpage(page);
+        await LoginPage.openeventhubwithdifferenturl();
+        await expect(page).toHaveURL(/login/);
+});

@@ -21,6 +21,11 @@ class loginpage
         await this.page.goto('/login');
     }
 
+     async openeventhubwithdifferenturl()
+    {
+        await this.page.goto('/bookings');
+    }
+
     async logintoeventhub(email, password)
     {
         await this.emailInput.fill(email);
