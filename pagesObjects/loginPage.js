@@ -10,7 +10,9 @@ class loginpage
         this.emailvalidation = page.getByTestId('user-email-display');
         this.logoutbutton = page.getByRole('button',{name: 'Logout'});
         this.erroremailmsg = page.getByText('Enter a valid email');
-        
+        this.errorpasswordmsg = page.getByText('Password must be at least 6 characters');
+        this.errorpopup= page.getByText ("Invalid email or password");
+
 
     }
 
@@ -24,6 +26,12 @@ class loginpage
         await this.emailInput.fill(email);
         await this.passwordInput.fill(password);
         await this.loginButton.click();
+    }
+
+    async logindataclear()
+    {
+        await this.emailInput.clear();
+        await this.passwordInput.clear();
     }
 }
 module.exports = { loginpage };

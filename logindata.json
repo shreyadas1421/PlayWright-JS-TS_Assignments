@@ -4,10 +4,22 @@
     "password": "Abcdefgh@11"
   },
   "invalidUsers": 
+    [{
+      "scenario": "when email invalid and not in email format",
+      "email": "nobody",
+      "password": "wrong123" 
+    },
     {
-     "email": "nobody@example.com",
-    "password": "wrong123" 
-    }
+      "scenario": "when password length less than 6 char",
+      "email": "sd@gmail.com",
+      "password": "dss11"
+
+    },
+    {
+      "scenario": "invalid email with correct email format & invalid password with correct length",
+      "email": "s2334d@gmail.com",
+      "password": "sdcfvgb@11"
+    }]
   
 }
 
