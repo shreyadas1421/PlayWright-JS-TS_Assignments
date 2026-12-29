@@ -1,0 +1,10 @@
+{
+  "search": {
+    "searchText": "world",
+    "Filtercatagory": "Conference",
+    "city":"Hyderabad",
+    "expectedTittle": "World Tech Summit",
+    "expectedfilteredcardcount": 1
+  }
+  
+}

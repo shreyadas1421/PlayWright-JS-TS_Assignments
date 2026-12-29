@@ -1,11 +1,9 @@
 import{test,expect} from '@playwright/test';
 import { loginpage } from '../../pagesObjects/loginPage';
-import data  from '../../logindata.json'
+import data  from '../utils/logindata.json'
 
 test('Valid Login Test', async ({page}) => 
     {
-        //const email = 'sd@gmail.com';
-        //const password = 'Abcdefgh@11';
         const LoginPage = new loginpage(page);
         await LoginPage.openeventhub();
         await LoginPage.logintoeventhub(data.validUser.email, data.validUser.password);
