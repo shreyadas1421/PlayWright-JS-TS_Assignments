@@ -50,7 +50,7 @@ class eventpage{
 
     }
 
-    async booknow(card)
+    async bookNow(card)
     {
         await card.getByTestId('book-now-btn').click();
         await this.page.waitForURL(/\/events\//);

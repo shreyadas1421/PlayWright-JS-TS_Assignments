@@ -1,0 +1,16 @@
+[
+  { 
+   "event": {
+      "title": "World Tech Summit",
+      "searchText": "World Tech Summit",
+      "category": "Conference",
+      "city": "Hyderabad"
+    },
+    "quantity": 1,
+    "customer": {
+      "name": "Asha Rao",
+      "email": "asha.rao@example.com",
+      "phone": "9876543210"
+    }
+}
+]
